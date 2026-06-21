@@ -1,0 +1,26 @@
+{
+  "name": "urlist-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@azure/cosmos": "^4.9.3",
+    "@hono/node-server": "^1.14.3",
+    "hono": "^4.8.3",
+    "jose": "^6.2.2",
+    "nanoid": "^5.1.15",
+    "open-graph-scraper": "^6.11.0",
+    "urlist-shared": "file:../../urlist-shared",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.39",
+    "tsx": "^4.20.3",
+    "typescript": "^5"
+  }
+}
