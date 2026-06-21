@@ -57,10 +57,10 @@ listsRoutes.get('/', async (c) => {
         return { ...list, stats };
       }),
     );
-    return c.json(listsWithStats);
+    return c.json({ data: listsWithStats });
   }
 
-  return c.json(lists);
+  return c.json({ data: lists });
 });
 
 // POST /api/lists - publish new list
