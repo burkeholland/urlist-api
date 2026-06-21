@@ -61,5 +61,5 @@ slugsRoutes.get('/:slug/resolve', async (c) => {
     return c.json({ error: { code: 'SLUG_NOT_FOUND', message: 'No list found for this slug.' } }, 404);
   }
 
-  return c.json({ slug, listId });
+  return c.json({ slug, id: listId });
 });
